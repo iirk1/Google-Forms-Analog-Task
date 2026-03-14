@@ -36,7 +36,7 @@ The project demonstrates **advanced state management with RTK Query, full-stack 
 ### **1. Clone the repository**
 
 ```bash
-git clone [your-repository-link]
+git clone [https://github.com/iirk1/Google-Forms-Analog-Task.git]
 cd dynamic-form-builder
 ```
 
