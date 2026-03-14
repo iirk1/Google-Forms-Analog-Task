@@ -1,0 +1,20 @@
+html,
+body,
+#root {
+  background-color: #f6fbfe;
+
+  font-family: "Google Sans", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  height: 100%;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+}

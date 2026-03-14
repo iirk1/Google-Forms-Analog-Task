@@ -1,0 +1,59 @@
+.content {
+  padding: 40px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.form__card {
+  width: 350px;
+}
+
+.title {
+  display: block;
+  height: 70px;
+  padding: 5px 10px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+
+  background-color: #4cabd0;
+  color: #000;
+  font-weight: 800;
+  border: 1px solid #4cabd0;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 5%;
+}
+
+.desc {
+  height: 100px;
+  padding: 20px 10px;
+  overflow: auto;
+  background-color: #4cabd034;
+  font-size: 14px;
+  font-weight: 500;
+  width: 350px;
+
+  text-transform: uppercase;
+  letter-spacing: 5%;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #4cabd034;
+  // text-decoration: underline;
+}
+
+.btn {
+  color: #37a6d2;
+  font-weight: 400;
+
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  color: #000000;
+}

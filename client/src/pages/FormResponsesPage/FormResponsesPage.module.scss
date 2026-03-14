@@ -1,0 +1,30 @@
+.wrapper {
+  max-width: 500px;
+  margin: 0 auto;
+}
+.title {
+  color: #4cabd0;
+  font-size: 21px;
+  margin: 20px 0;
+}
+
+.answerNumber {
+  padding: 10px;
+  border-bottom: 1px solid #4cabd0;
+  margin-bottom: 10px;
+}
+
+.answerRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.answerValue {
+  color: #4cabd0;
+  font-size: 16px;
+}
+
+.responseCard {
+  margin-bottom: 30px;
+}
